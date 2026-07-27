@@ -530,10 +530,11 @@ a.btn-grad{text-decoration:none}
 @media (max-width:860px){.pricewrap{grid-template-columns:1fr}}
 
 /* ---------- 09 final cta + footer ---------- */
+@media (max-width:760px){.cta-sec h2 .dbr{display:none}}
 .cta-sec{position:relative;padding:130px 20px 110px;text-align:center;overflow:hidden}
 .cta-sec::before{content:"";position:absolute;inset:auto -20% -60% -20%;height:120%;
   background:radial-gradient(50% 55% at 50% 100%,rgba(201,164,94,.13),transparent 70%);pointer-events:none}
-.cta-sec h2{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.12;font-size:clamp(1.9rem,4.4vw,3.4rem);max-width:21ch;margin:0 auto;
+.cta-sec h2{font-family:var(--display);font-weight:600;letter-spacing:-.03em;line-height:1.12;font-size:clamp(1.9rem,4.4vw,3.4rem);max-width:38ch;margin:0 auto;
   background:linear-gradient(180deg,#fff 40%,#c9c9d6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .cta-sub{margin:22px auto 0;max-width:62ch;font-size:.98rem;line-height:1.7;color:var(--muted)}
 .cta-row{display:flex;justify-content:center;margin-top:34px}
@@ -1147,7 +1148,7 @@ a.statsrc:hover .sarr{transform:translate(2px,-2px)}
 
 <!-- ===== 09 · FINAL CTA ===== -->
 <section class="cta-sec" id="contact">
-  <h2 class="rv">In 12 months, one company will be the AI's answer in your category.<br><span class="accent">Let that company be you.</span></h2>
+  <h2 class="rv">In 12 months, one company will<br class="dbr"> be the AI's answer in your category.<br><span class="accent">Let that company be you.</span></h2>
   <p class="cta-sub rv">Every month you wait, a competitor's videos age into authority, and AI trusts what has been answering questions for a year. The position compounds. It cannot be bought back later.</p>
   <div class="cta-row rv"><button type="button" class="btn-grad" data-audit>Get your free AI Visibility Audit <span class="arw">→</span></button></div>
   <div class="contact-line rv">
@@ -1191,7 +1192,7 @@ a.statsrc:hover .sarr{transform:translate(2px,-2px)}
     <div class="asuccess" id="aSuccessView">
       <div class="achk">✓</div>
       <h3>Check your <span class="accent">inbox.</span></h3>
-      <p>It will take us 30 minutes to audit your website and to pull what AI says about your category. The report will be sent to you as soon as it's done.<span id="aSuccessEmail" style="display:none"></span></p>
+      <p>I just emailed <b id="aSuccessEmail">you</b>. I'll pull what AI says about your category and send a time to walk you through it. If AI already names you, just reply and we'll skip the call.</p>
     </div>
   </div>
 </div>
