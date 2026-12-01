@@ -3045,6 +3045,7 @@ posthog.init(KEY,{api_host:'https://us.i.posthog.com',person_profiles:'identifie
       if(!a.getAttribute('data-base'))a.setAttribute('data-base',u.toString());
       FIELDS.forEach(function(k){if(attr[k])u.searchParams.set(k,attr[k]);});
       u.searchParams.set('cta',a.getAttribute('data-cta')||'unlabelled');
+      try{if(window.posthog&&posthog.get_distinct_id){var pid=posthog.get_distinct_id();if(pid&&typeof pid==='string')u.searchParams.set('ph_id',pid);}}catch(e){}
       if(attr.landing)u.searchParams.set('landing',attr.landing.slice(0,120));
       if(attr.ref)u.searchParams.set('ref',attr.ref);
       a.href=u.toString();
