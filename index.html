@@ -1643,8 +1643,15 @@ nav:not(.scrolled) .navtoggle span{background:#fff}
 <script id="ph-init">
 (function(){var KEY='phc_qn4xYWmQGuzXGtrDj6nya3ZJMdDXqZ2rkfqL63zCSeU2';if(KEY.indexOf('REPLACE')>-1)return;
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister identify setPersonProperties group reset get_distinct_id get_session_id alias set_config startSessionRecording stopSessionRecording opt_in_capturing opt_out_capturing has_opted_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-posthog.init(KEY,{api_host:'https://us.i.posthog.com',person_profiles:'identified_only',capture_pageview:true,capture_pageleave:true});
+var EU=(function(){if(/[?&]zb_eu=1/.test(location.search))return true;try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';return /^(Europe\/|Arctic\/Longyearbyen$|Atlantic\/(Azores|Canary|Madeira|Faroe|Faeroe|Reykjavik)$|Asia\/(Nicosia|Famagusta)$|Africa\/Ceuta$|America\/(Guadeloupe|Martinique|Cayenne|St_Barthelemy|Marigot)$|Indian\/(Reunion|Mayotte)$|(GB|GB-Eire|Eire|Iceland|Poland|Portugal|WET|CET|MET|EET)$)/.test(z);}catch(e){return true;}})();window.ZB_EU=EU;
+var cfg={api_host:'https://us.i.posthog.com',person_profiles:'identified_only',capture_pageview:true,capture_pageleave:true};
+if(EU){cfg.cookieless_mode='always';cfg.disable_session_recording=true;}
+posthog.init(KEY,cfg);if(EU)posthog.register({zb_privacy:'eu_cookieless'});
 })();
+</script>
+<script id="rb2b">
+/* RB2B visitor ID, non-EU visitors only (EU/UK: cookieless PostHog, no RB2B) */
+if(!window.ZB_EU){!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("R6G5YH51DW65");}
 </script>
 <style id="s8c-book">
 /* 2 Dec: section 08 v3, minimal (one line, one button, a 4-point timeline) */
@@ -3038,8 +3045,9 @@ posthog.init(KEY,{api_host:'https://us.i.posthog.com',person_profiles:'identifie
   var KEY='zb_attr', DAYS=90, FIELDS=['utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
   function params(){var o={};(location.search||'').replace(/^\?/,'').split('&').forEach(function(kv){if(!kv)return;var i=kv.indexOf('=');var k=decodeURIComponent(i<0?kv:kv.slice(0,i));var val=i<0?'':kv.slice(i+1);try{val=decodeURIComponent(val.replace(/\+/g,' '));}catch(e){}o[k]=val;});return o;}
   function host(u){try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return '';}}
-  function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Date.now()-s.t<DAYS*864e5)return s;}catch(e){}return null;}
-  function save(a){try{localStorage.setItem(KEY,JSON.stringify(a));}catch(e){}}
+  var EU=!!window.ZB_EU;
+  function load(){if(EU)return null;try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Date.now()-s.t<DAYS*864e5)return s;}catch(e){}return null;}
+  function save(a){if(EU)return;try{localStorage.setItem(KEY,JSON.stringify(a));}catch(e){}}
   var q=params(), stored=load();
   var ref=document.referrer&&host(document.referrer)!==location.hostname.replace(/^www\./,'')?document.referrer:'';
   var tagged=FIELDS.some(function(k){return q[k];});
@@ -3056,7 +3064,7 @@ posthog.init(KEY,{api_host:'https://us.i.posthog.com',person_profiles:'identifie
       if(!a.getAttribute('data-base'))a.setAttribute('data-base',u.toString());
       FIELDS.forEach(function(k){if(attr[k])u.searchParams.set(k,attr[k]);});
       u.searchParams.set('cta',a.getAttribute('data-cta')||'unlabelled');
-      try{if(window.posthog&&posthog.get_distinct_id){var pid=posthog.get_distinct_id();if(pid&&typeof pid==='string')u.searchParams.set('ph_id',pid);}}catch(e){}
+      if(!EU){try{if(window.posthog&&posthog.get_distinct_id){var pid=posthog.get_distinct_id();if(pid&&typeof pid==='string'&&pid.charAt(0)!=='$')u.searchParams.set('ph_id',pid);}}catch(e){}}
       if(attr.landing)u.searchParams.set('landing',attr.landing.slice(0,120));
       if(attr.ref)u.searchParams.set('ref',attr.ref);
       a.href=u.toString();
