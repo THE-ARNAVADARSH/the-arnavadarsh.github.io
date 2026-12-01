@@ -1,13 +1,15 @@
 # Zenith Bureau
 
-> Done-for-you YouTube + Reddit + AI search visibility (AEO/GEO) agency for AI SaaS founders. When buyers ask ChatGPT what to buy, our clients are the answer.
+> Founder-led GTM for funded startups. We grow a founder's X and LinkedIn audience, then turn that attention into booked sales calls with outreach, cold email and ads run from the founder's own accounts.
 
-Zenith Bureau builds the machine that makes AI cite you: YouTube channel production for your brand (4 to 6 videos a month), a managed Reddit presence with a real human behind every comment, machine-legible site work (schema, llms.txt, FAQ pages), and monthly AI citation tracking across ChatGPT, Perplexity, and Google.
+Zenith Bureau is a two-founder GTM team (Shruti Lohariwal, personal brand; Arnav Adarsh, GTM engineering) working with funded B2B and AI startups.
 
-Founder: Arnav Adarsh
-Contact: arnav@zenithbureau.com
-Book a call: https://cal.com/arnav-adarsh-bkv1q6/arnav-zenith-calendar
+## Plans
+- X and LinkedIn personal branding: content written in the founder's voice, posted and engaged for them. Guaranteed: 100K organic impressions on X and on LinkedIn in 60 days; 20 founders or VCs the client picks follow back in 90 days.
+- Founder-led GTM: personal branding plus DM outreach, cold email on buying signals and B2B ads. Guaranteed: a qualified-meeting target, agreed at kickoff, held by day 90.
+- Company GTM: everything above across every channel for the founder plus two teammates, with AEO, Reddit, website and funnels.
+- Miss a guarantee and invoices stop while the work continues until it is hit.
 
-## Pages
-- [Home](https://zenithbureau.com/): what we do, proof of work, pricing tiers (Visibility Engine, Category King), FAQ
-- [Anti-Spam Policy](https://zenithbureau.com/anti-spam.html)
+## Contact
+- Book an intro call: https://cal.com/arnav-adarsh-bkv1q6/intro
+- Website: https://zenithbureau.com/
