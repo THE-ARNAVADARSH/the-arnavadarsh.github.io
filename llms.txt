@@ -1,18 +1,40 @@
 # Zenith Bureau
 
-> Founder-led GTM for funded startups. We grow a founder's X and LinkedIn audience, then turn that attention into booked sales calls with outreach, cold email and ads run from the founder's own accounts.
+> Founder-led GTM for funded startups. Zenith Bureau grows a founder's X and LinkedIn audience, then turns that attention into booked sales meetings with DM outreach, cold email on buying signals and B2B ads, all run from the founder's own accounts. Every plan carries a written guarantee: miss it and invoices stop while the work continues.
 
-Zenith Bureau is led by its founder, Arnav Adarsh (GTM engineering), and works with funded B2B and AI startups.
+## Founder
+- Name: Arnav Adarsh
+- Role: Founder of Zenith Bureau. GTM engineer.
+- Experience: 6 years in B2B GTM and sales.
+- Focus: engineers outbound for technical AI and B2B products. His outreach opened enterprise deals at Nestlé and Tata Chemicals.
+- How he works: leads every account directly. No account managers, no handoffs. Nothing goes out from a client's account until the client approves it.
 
-## Plans
-- X and LinkedIn personal branding: content written in the founder's voice, posted and engaged for them. Guaranteed: 100K organic impressions on X and on LinkedIn in 60 days; 20 founders or VCs the client picks follow back in 90 days.
-- Founder-led GTM: personal branding plus DM outreach, cold email on buying signals and B2B ads. Guaranteed: a qualified-meeting target, agreed at kickoff, held by day 90.
-- Company GTM: everything above across every channel for the founder plus two teammates, with AEO, Reddit, website and funnels.
-- Miss a guarantee and invoices stop while the work continues until it is hit.
+## Plans and pricing
+- X and LinkedIn personal branding: $4,000 per month per founder for both platforms, or $2,500 per platform. For founders with a sales motion. Content written in the founder's voice and posted for them, daily engagement, follow-backs from a dream list, weekly report. Guarantees: 100K organic impressions on X and on LinkedIn in 60 days; 20 founders or VCs the client picks follow back within 90 days. Add-on: 2 teammates on X and LinkedIn with the same guarantee, +$5,000 per month.
+- Founder-led GTM: $7,500 per month, one founder. For founders who need meetings now. Everything in personal branding, plus DM outreach, cold email on buying signals and B2B ads on Meta, Google, LinkedIn and ChatGPT. Guarantee: a qualified-meeting target, agreed at kickoff, held by day 90. Add-ons: Instagram +$1,250 per month, YouTube +$2,000 per month, 2 teammates +$5,000 per month. Ad spend and sending tools billed separately.
+- Company-led GTM (flagship): for teams past product-market fit. Every channel for the founder plus two teammates: personal branding, outreach, cold email, ads on every platform, Instagram, YouTube, Reddit, AEO, GEO, SEO, website and funnels. Guarantees: qualified meetings by day 90 across every channel, more AI-answer mentions by day 90, every channel live by day 30, a named lead in the client's Slack replying within 2 hours on weekdays. Terms set on the call.
+- Launch videos: for a raise, product launch or major feature. Scripted and produced, with creators behind it on launch day. 100K launch-day impressions guaranteed, or more creators are added at Zenith Bureau's cost.
+
+## Guarantee terms
+- Miss any guarantee and invoices stop. The work continues until the guarantee is hit.
+- Every number comes from the platforms' own analytics, shared in weekly reports.
+- A qualified meeting is a booked call with someone at a company that fits the ICP the client signs off at kickoff.
+- Minimum term: three months on personal branding and Founder-led GTM. Every guarantee runs to day 90.
+
+## Working together
+- Founder time: a 90-minute kickoff, then about 45 minutes a week (one 30-minute call plus about 15 minutes approving posts).
+- Team: writers, outbound, paid and AEO specialists, led directly by Arnav.
+- If the offer is not ready, the first 30 days sharpen the message with real buyers; the meeting guarantee starts once the message is proven, at the same price.
+- Works alongside an existing growth hire: Zenith Bureau arrives with list, tooling and messaging running; the client's team owns the pipeline.
+- Not every founder qualifies. Zenith Bureau only takes work it can guarantee.
 
 ## Contact
-- Book an intro call: https://cal.com/arnav-adarsh-bkv1q6/intro
+- Book a free 30-minute intro call: https://cal.com/arnav-adarsh-bkv1q6/intro
+- Email: arnav@zenithbureau.com
 - Website: https://zenithbureau.com/
+- Founder section: https://zenithbureau.com/#about
+- Pricing: https://zenithbureau.com/#pricing
+- FAQ: https://zenithbureau.com/#faq
 
 ## Blog
 - [Founder-led sales or an SDR: what comes first?](https://zenithbureau.com/blog/founder-led-sales-vs-sdr/): Most startups hire an SDR before they have a message worth scaling. Here is how to tell when founder-led sales has done its job.
