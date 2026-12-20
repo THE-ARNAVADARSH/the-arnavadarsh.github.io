@@ -82,6 +82,12 @@ posthog.init(KEY,cfg);if(EU)posthog.register({zb_privacy:'eu_cookieless'});
 <script id="rb2b">
 /* RB2B visitor ID, non-EU visitors only (EU/UK: cookieless PostHog, no RB2B) */
 if(!window.ZB_EU){!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("R6G5YH51DW65");}
+
+/* Google Analytics 4 (G-HQBTX7068N). EU/UK: no cookies (consent mode denied). */
+(function(){var ID='G-HQBTX7068N';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:window.ZB_EU?'denied':'granted'});
+gtag('js',new Date());gtag('config',ID);
+var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(g);})();
 </script>
 </head><body>
 <header class="nav"><div class="wrap"><a class="mark" href="https://zenithbureau.com/">Zenith Bureau</a>
